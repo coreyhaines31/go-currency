@@ -84,7 +84,7 @@ type InvalidAmountError struct {
 }
 
 func (e *InvalidAmountError) Error() string {
-	return fmt.Sprintf("invalid amount %q: %s", e.Input, e.Reason)
+	return fmt.Sprintf("invalid amount \"%s\": %s", e.Input, e.Reason)
 }
 
 // InexactAmountError reports an amount with more decimal places than the
